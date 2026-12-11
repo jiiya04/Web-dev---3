@@ -1,0 +1,27 @@
+{
+  "name": "secure-connect-communication-platform",
+  "version": "1.0.0",
+  "description": "Lab 4: Secure Connect and Communication Platform backend with JWT, bcrypt, RBAC, Notes API, EventEmitter, and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "jwt",
+    "bcrypt",
+    "socketio",
+    "rbac"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.3"
+  }
+}
